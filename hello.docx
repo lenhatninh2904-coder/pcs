@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tài liệu của tôi</title>
+</head>
+<body style="font-family: Arial; padding: 30px;">
+    <h2>Danh sách tài liệu</h2>
+    <ul>
+        <li><a href="ten-file.docx" download>Tải tài liệu 1</a></li>
+    </ul>
+</body>
+</html>
